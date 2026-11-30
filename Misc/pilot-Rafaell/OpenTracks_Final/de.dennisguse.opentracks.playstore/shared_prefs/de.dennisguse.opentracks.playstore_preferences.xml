@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <int name="lastVersionKey" value="2" />
+    <string name="statsUnits">IMPERIAL</string>
+    <int name="totalRowsDeletedKey" value="148" />
+    <string name="statsCustomLayoutFieldsKey">Default Layout;2;distance,1,1,0;total_time,1,1,0;speed,1,1,0;moving_time,1,1,0;average_speed,1,0,0;max_speed,1,0,0;average_moving_speed,1,0,0;altitude,1,0,0;gain,1,0,0;loss,1,0,0;pace,0,0,0;average_moving_pace,0,0,0;average_pace,0,0,0;average_segment_pace,0,0,0;elapsed_segment_time,0,0,0;fastest_pace,0,0,0;coordinates,0,0,1;heart_rate,0,0,0;cadence,0,0,0;power,0,0,0;time,0,0,0;temperature,0,0,0</string>
+    <boolean name="showIntroduction" value="false" />
+</map>
