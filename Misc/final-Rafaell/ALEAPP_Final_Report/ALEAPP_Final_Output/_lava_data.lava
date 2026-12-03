@@ -1,0 +1,326 @@
+{
+    "lava_schema_version": 2,
+    "parser_info": {
+        "leapp_name": "ALEAPP",
+        "leapp_version": "2026.4.3",
+        "leapp_mode": "GUI",
+        "package": "Binary",
+        "OS": "Windows-11-10.0.26300-SP0",
+        "start_timestamp": 1796113972,
+        "end_timestamp": 1796113972
+    },
+    "param_input": "\\\\?\\C:\\Users\\rafae\\OneDrive\\Documents\\Group 6\\final-Rafaell\\ALEAPP_Working_Copy",
+    "param_output": "\\\\?\\C:\\Users\\rafae\\OneDrive\\Documents\\Group 6\\final-Rafaell\\ALEAPP_Final_Report\\ALEAPP_Final_Output",
+    "param_type": "fs",
+    "param_profile": null,
+    "profile_used": false,
+    "processing_status": "Complete",
+    "lava_db_name": "_lava_artifacts.db",
+    "modules": [
+        {
+            "module_name": "joplin",
+            "module_status": "Complete",
+            "artifact_name": "joplin_notes",
+            "file_count": 2
+        },
+        {
+            "module_name": "joplin",
+            "module_status": "Complete",
+            "artifact_name": "joplin_notebooks",
+            "file_count": 2
+        },
+        {
+            "module_name": "joplin",
+            "module_status": "Complete",
+            "artifact_name": "joplin_resources",
+            "file_count": 2
+        },
+        {
+            "module_name": "openTracks",
+            "module_status": "Complete",
+            "artifact_name": "opentracks_tracks",
+            "file_count": 2
+        },
+        {
+            "module_name": "openTracks",
+            "module_status": "Complete",
+            "artifact_name": "opentracks_trackpoints",
+            "file_count": 2
+        },
+        {
+            "module_name": "openTracks",
+            "module_status": "Complete",
+            "artifact_name": "opentracks_markers",
+            "file_count": 2
+        },
+        {
+            "module_name": "usagestatsVersion",
+            "module_status": "No files found",
+            "artifact_name": "usagestatsVersion",
+            "file_count": 0
+        }
+    ],
+    "artifacts": {
+        "Joplin": [
+            {
+                "artifact_key": "joplin_resources",
+                "name": "Joplin - Attachments",
+                "tablename": "joplin_resources",
+                "module": "joplin",
+                "column_map": {
+                    "created": "Created",
+                    "updated": "Updated",
+                    "title": "Title",
+                    "file_name": "File Name",
+                    "mime_type": "Mime Type",
+                    "file_extension": "File Extension",
+                    "size": "Size",
+                    "ocr_text": "OCR Text",
+                    "encryption_applied": "Encryption Applied",
+                    "resource_id": "Resource ID"
+                },
+                "artifact_icon": "paperclip",
+                "record_count": 3,
+                "source_path": "//?/C:/Users/rafae/OneDrive/Documents/Group 6/final-Rafaell/ALEAPP_Final_Report/ALEAPP_Final_Output/data/net.cozic.joplin/databases/joplin.sqlite",
+                "object_columns": [
+                    {
+                        "name": "created",
+                        "type": "datetime"
+                    },
+                    {
+                        "name": "updated",
+                        "type": "datetime"
+                    }
+                ]
+            },
+            {
+                "artifact_key": "joplin_notebooks",
+                "name": "Joplin - Notebooks",
+                "tablename": "joplin_notebooks",
+                "module": "joplin",
+                "column_map": {
+                    "created": "Created",
+                    "updated": "Updated",
+                    "notebook": "Notebook",
+                    "parent_notebook": "Parent Notebook",
+                    "deleted": "Deleted",
+                    "note_count": "Note Count",
+                    "notebook_id": "Notebook ID"
+                },
+                "artifact_icon": "folders",
+                "record_count": 3,
+                "source_path": "//?/C:/Users/rafae/OneDrive/Documents/Group 6/final-Rafaell/ALEAPP_Final_Report/ALEAPP_Final_Output/data/net.cozic.joplin/databases/joplin.sqlite",
+                "object_columns": [
+                    {
+                        "name": "created",
+                        "type": "datetime"
+                    },
+                    {
+                        "name": "updated",
+                        "type": "datetime"
+                    },
+                    {
+                        "name": "deleted",
+                        "type": "datetime"
+                    }
+                ]
+            },
+            {
+                "artifact_key": "joplin_notes",
+                "name": "Joplin - Notes",
+                "tablename": "joplin_notes",
+                "module": "joplin",
+                "column_map": {
+                    "created": "Created",
+                    "updated": "Updated",
+                    "title": "Title",
+                    "body": "Body",
+                    "notebook": "Notebook",
+                    "latitude": "Latitude",
+                    "longitude": "Longitude",
+                    "altitude": "Altitude",
+                    "is_todo": "Is To-Do",
+                    "todo_due": "To-Do Due",
+                    "todo_completed": "To-Do Completed",
+                    "deleted": "Deleted",
+                    "source_url": "Source URL",
+                    "author": "Author",
+                    "markup": "Markup",
+                    "encryption_applied": "Encryption Applied",
+                    "note_id": "Note ID"
+                },
+                "artifact_icon": "notes",
+                "record_count": 11,
+                "source_path": "//?/C:/Users/rafae/OneDrive/Documents/Group 6/final-Rafaell/ALEAPP_Final_Report/ALEAPP_Final_Output/data/net.cozic.joplin/databases/joplin.sqlite",
+                "object_columns": [
+                    {
+                        "name": "created",
+                        "type": "datetime"
+                    },
+                    {
+                        "name": "updated",
+                        "type": "datetime"
+                    },
+                    {
+                        "name": "todo_due",
+                        "type": "datetime"
+                    },
+                    {
+                        "name": "todo_completed",
+                        "type": "datetime"
+                    },
+                    {
+                        "name": "deleted",
+                        "type": "datetime"
+                    }
+                ]
+            }
+        ],
+        "OpenTracks": [
+            {
+                "artifact_key": "opentracks_trackpoints",
+                "name": "OpenTracks - Trackpoints",
+                "tablename": "opentracks_trackpoints",
+                "module": "openTracks",
+                "column_map": {
+                    "time": "Time",
+                    "time_local": "Time (Local)",
+                    "latitude": "Latitude",
+                    "longitude": "Longitude",
+                    "altitude_m": "Altitude (m)",
+                    "accuracy_m": "Accuracy (m)",
+                    "speed_ms": "Speed (m/s)",
+                    "bearing": "Bearing",
+                    "type": "Type",
+                    "track": "Track",
+                    "track_id": "Track ID",
+                    "trackpoint_id": "Trackpoint ID",
+                    "heart_rate": "Heart Rate",
+                    "cadence": "Cadence",
+                    "power": "Power",
+                    "temperature": "Temperature",
+                    "source_file": "Source File"
+                },
+                "artifact_icon": "map-pin",
+                "record_count": 692,
+                "source_path": "//?/C:/Users/rafae/OneDrive/Documents/Group 6/final-Rafaell/ALEAPP_Final_Report/ALEAPP_Final_Output/data/de.dennisguse.opentracks/databases/database.db",
+                "object_columns": [
+                    {
+                        "name": "time",
+                        "type": "datetime"
+                    }
+                ]
+            },
+            {
+                "artifact_key": "opentracks_tracks",
+                "name": "OpenTracks - Tracks",
+                "tablename": "opentracks_tracks",
+                "module": "openTracks",
+                "column_map": {
+                    "start_time": "Start Time",
+                    "start_local": "Start (Local)",
+                    "stop_time": "Stop Time",
+                    "name": "Name",
+                    "description": "Description",
+                    "activity_type": "Activity Type",
+                    "activity_type_as_stored": "Activity Type (as stored)",
+                    "total_duration_s": "Total Duration (s)",
+                    "moving_duration_s": "Moving Duration (s)",
+                    "distance_m": "Distance (m)",
+                    "max_speed_ms": "Max Speed (m/s)",
+                    "altitude_min_m": "Altitude Min (m)",
+                    "altitude_max_m": "Altitude Max (m)",
+                    "altitude_gain_m": "Altitude Gain (m)",
+                    "altitude_loss_m": "Altitude Loss (m)",
+                    "utc_offset": "UTC Offset",
+                    "track_id": "Track ID",
+                    "source_file": "Source File"
+                },
+                "artifact_icon": "activity",
+                "record_count": 4,
+                "source_path": "//?/C:/Users/rafae/OneDrive/Documents/Group 6/final-Rafaell/ALEAPP_Final_Report/ALEAPP_Final_Output/data/de.dennisguse.opentracks/databases/database.db",
+                "object_columns": [
+                    {
+                        "name": "start_time",
+                        "type": "datetime"
+                    },
+                    {
+                        "name": "stop_time",
+                        "type": "datetime"
+                    }
+                ]
+            }
+        ]
+    },
+    "meta": {
+        "modules": [
+            {
+                "module_name": "joplin",
+                "module_filename": "joplin.py",
+                "artifacts": [
+                    {
+                        "artifact_key": "joplin_notes",
+                        "tablename": "joplin_notes",
+                        "name": "Joplin - Notes",
+                        "description": "Parses the notes and to-dos stored by the Joplin Android client.",
+                        "author": "@AlexisBrignoni, Claude",
+                        "created_date": "2026-08-30",
+                        "last_updated_date": "2026-08-30",
+                        "notes": "One row per note in the notes table of databases/joplin.sqlite. Each row carries the note's title and body, the notebook it lives in resolved from the parent folder, its created and updated times, and its geolocation. The times are Unix milliseconds and were UTC on the tested device, so they are reported as UTC. Latitude, Longitude and Altitude are the note's stored location columns, reported as stored; Altitude was 0 on the tested notes, and what a 0 value means was not sourced. A note can be a to-do, in which case Is To-Do is set and the To-Do Due and To-Do Completed times are populated when present. Deleted is the deleted_time column, Unix milliseconds; a row carrying a value there is still present in the table. Markup is decoded from the app's own MarkupLanguage values, 1 Markdown and 2 HTML (packages/renderer/types.ts at laurent22/joplin 3f23202e); any other value is reported as stored. A note whose Encryption Applied flag is set has a body that is not readable here; the Body column reports that it is encrypted for those rows. Source URL and Author are reported where the note carries them. The revisions table is not parsed here.",
+                        "category": "Joplin"
+                    },
+                    {
+                        "artifact_key": "joplin_notebooks",
+                        "tablename": "joplin_notebooks",
+                        "name": "Joplin - Notebooks",
+                        "description": "Parses the notebooks (folders) created in the Joplin Android client.",
+                        "author": "@AlexisBrignoni, Claude",
+                        "created_date": "2026-08-30",
+                        "last_updated_date": "2026-08-30",
+                        "notes": "One row per notebook in the folders table of databases/joplin.sqlite. Notebooks can be nested, so the Parent Notebook column resolves the parent id to its title where the notebook has a parent. Created and Updated are Unix milliseconds reported as UTC. Deleted is the deleted_time column, Unix milliseconds, reported where set. The Note Count is the number of notes whose parent is this notebook.",
+                        "category": "Joplin"
+                    },
+                    {
+                        "artifact_key": "joplin_resources",
+                        "tablename": "joplin_resources",
+                        "name": "Joplin - Attachments",
+                        "description": "Parses the attachments (resources) stored by the Joplin Android client.",
+                        "author": "@AlexisBrignoni, Claude",
+                        "created_date": "2026-08-30",
+                        "last_updated_date": "2026-08-30",
+                        "notes": "One row per resource in the resources table of databases/joplin.sqlite. A resource is a file attached to a note. Each row gives the resource's title, original file name, mime type, file extension and size, and its created and updated times as UTC. OCR Text is the ocr_text column, reported as stored. The attachment bytes are not surfaced here. Encryption Applied is reported as stored.",
+                        "category": "Joplin"
+                    }
+                ]
+            },
+            {
+                "module_name": "openTracks",
+                "module_filename": "openTracks.py",
+                "artifacts": [
+                    {
+                        "artifact_key": "opentracks_tracks",
+                        "tablename": "opentracks_tracks",
+                        "name": "OpenTracks - Tracks",
+                        "description": "Parses recorded tracks from the OpenTracks Android app.",
+                        "author": "@AlexisBrignoni, Claude",
+                        "created_date": "2026-09-01",
+                        "last_updated_date": "2026-09-01",
+                        "notes": "One row per entry in the tracks table of databases/database.db. OpenTracks is an open source sport tracking app that records the device's position while a recording is running. Each row summarises one recording: its Name (the app defaults to the local start time, as on the tested device), Description, Activity Type, the Start and Stop times, Total Duration and Moving Duration in seconds, Distance in metres, Max Speed in metres per second, and the altitude minimum and maximum in metres. Start and Stop are Unix milliseconds reported as UTC. The track also stores its own UTC offset in seconds (ZoneOffset.ofTotalSeconds, ContentProviderUtils.java line 127 at OpenTracksApp/OpenTracks tag v4.28.2, ab8791a620a005da514e7659abd159eef10c5696), so Start (Local) and UTC Offset report the wall clock the recording was made against rather than an assumed zone; the tested track recorded -14400 seconds, which is UTC-4. Altitude Gain (m) and Altitude Loss (m) hold the app's cumulative climb and descent and were both empty on the tested track because the injected path held a constant altitude; they are kept because a blank there is a real statement about the recording. The individual positions are in the Trackpoints artifact, keyed by Track ID. A track records that the app was recording over that span, which is not the same as the device being in motion for all of it; Moving Duration is the app's own smaller figure.",
+                        "category": "OpenTracks"
+                    },
+                    {
+                        "artifact_key": "opentracks_trackpoints",
+                        "tablename": "opentracks_trackpoints",
+                        "name": "OpenTracks - Trackpoints",
+                        "description": "Parses recorded track positions from the OpenTracks Android app.",
+                        "author": "@AlexisBrignoni, Claude",
+                        "created_date": "2026-09-01",
+                        "last_updated_date": "2026-09-01",
+                        "notes": "One row per entry in the trackpoints table of databases/database.db, joined to the track it belongs to. Each row is a position the app logged while recording, so the rows are a location history for the recording periods. Latitude and Longitude are stored as integers and are divided by 1E6 (ContentProviderUtils.java lines 318 and 319 at OpenTracksApp/OpenTracks tag v4.28.2, ab8791a620a005da514e7659abd159eef10c5696); on the tested device a stored -77034198 reads as -77.034198. Both are empty on the segment rows described below. Time is Unix milliseconds reported as UTC, with Time (Local) derived from the parent track's recorded UTC offset. Accuracy is the position's reported accuracy in metres, Speed is metres per second and Bearing is degrees. Type is decoded from the app's TrackPoint.Type enum, -2 Segment start (manual), -1 Segment start (automatic), 0 Trackpoint, 1 Segment end (manual), 2 Sensorpoint and 3 Idle (TrackPoint.java at the same commit); any other value is reported as stored. That distinction matters: a -2 row marks a recording being started or resumed and a 1 row marks it being stopped, both of which the app's own comments attribute to user interaction, while -1 marks a gap the app itself decided to break on and 3 marks the device becoming idle. The segment rows carry no coordinates. The sensor columns (heart rate, cadence, power, temperature) were empty on the tested device, which had no sensor paired; they are kept because their absence is itself worth stating. Track ID held one value on the tested device because it carried a single recording, and Speed (m/s) and Bearing were identical across every row because the injected positions carried neither; on a device recording real movement both vary. KML output is produced from the coordinates.",
+                        "category": "OpenTracks"
+                    }
+                ]
+            }
+        ]
+    }
+}
