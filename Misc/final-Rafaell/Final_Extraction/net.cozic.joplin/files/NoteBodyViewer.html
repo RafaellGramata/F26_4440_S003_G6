@@ -1,0 +1,78 @@
+
+			<!DOCTYPE html>
+			<html>
+				<head>
+					<meta charset="UTF-8">
+					<meta name="viewport" content="width=device-width, initial-scale=1">
+					<style>
+						
+			code {
+				white-space: pre-wrap;
+				overflow-x: hidden;
+			}
+
+			body {
+				padding-left: 16px;
+				padding-right: 16px;
+			}
+		
+						 
+		@keyframes fade-in {
+			0% { opacity: 0; }
+			100% { opacity: 1; }
+		}
+
+		@keyframes fade-out {
+			0% { opacity: 1; }
+			100% { opacity: 0; }
+		}
+
+		.joplin-editPopup {
+			display: inline-block;
+			position: relative;
+
+			/* Don't take up any space in the line, overlay the button */
+			width: 0;
+			height: 0;
+			overflow: visible;
+
+			--edit-popup-width: 40px;
+			--edit-popup-padding: 10px;
+
+			/* Shift the popup such that it overlaps with the previous element. */
+			left: calc(0px - var(--edit-popup-width));
+
+			/* Match the top of the image */
+			vertical-align: top;
+		}
+
+		.joplin-editPopup > button {
+			padding: var(--edit-popup-padding);
+			width: var(--edit-popup-width);
+
+			animation: fade-in 0.4s ease;
+
+			background-color: #313640;
+			color: #ffffff;
+
+			border: none;
+		}
+
+		.joplin-editPopup img {
+			/* Make the image take up as much space as possible (minus padding) */
+			width: calc(var(--edit-popup-width) - var(--edit-popup-padding));
+		}
+
+		.joplin-editPopup.fadeOut {
+			animation: fade-out 400ms ease;
+		}
+	
+						
+					</style>
+				</head>
+				<body>
+					<div id="joplin-container-pluginAssetsContainer"></div>
+					<div id="joplin-container-content"></div>
+				</body>
+			</html>
+		

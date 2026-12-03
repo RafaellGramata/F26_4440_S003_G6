@@ -1,0 +1,14 @@
+Joplin - joplin.sqlite
+SHA256 hash of net.cozic.joplin\databases\joplin.sqlite:
+27ac4a14799dc93432db0ad13366f0ee599d8daa4462c5711ec585c6356cefd7
+CertUtil: -hashfile command completed successfully.
+
+Joplin - log.sqlite
+SHA256 hash of net.cozic.joplin\databases\log.sqlite:
+d00b969361f6a1876df98f3fbef3b7ff802eeecff1aa666b70fe21bdd3847218
+CertUtil: -hashfile command completed successfully.
+
+OpenTracks - database.db
+SHA256 hash of de.dennisguse.opentracks.playstore\databases\database.db:
+f3c9e74c4e26d8603a19116e6d0f7d358000a377e54b933fde15059b6ae8395e
+CertUtil: -hashfile command completed successfully.
