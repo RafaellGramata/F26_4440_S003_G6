@@ -1,0 +1,38 @@
+Source: nonroot\telegram_downgrade.tar  label: nonroot_tg  run: 2026-12-01 06:27:13 UTC
+
+[Telegram] analysis_nonroot\extracted\apps\org.telegram.messenger\f\account3\cache4.db
+  account folder: account3, tables: 97
+  users (0): 
+  chats (0): 
+  messages_v2: 0 rows -> telegram_nonroot_tg_account3_messages.csv
+
+[Telegram] analysis_nonroot\extracted\apps\org.telegram.messenger\f\account2\cache4.db
+  account folder: account2, tables: 97
+  users (0): 
+  chats (0): 
+  messages_v2: 0 rows -> telegram_nonroot_tg_account2_messages.csv
+
+[Telegram] analysis_nonroot\extracted\apps\org.telegram.messenger\f\account1\cache4.db
+  account folder: account1, tables: 97
+  users (0): 
+  chats (0): 
+  messages_v2: 0 rows -> telegram_nonroot_tg_account1_messages.csv
+
+[Telegram] analysis_nonroot\extracted\apps\org.telegram.messenger\f\cache4.db
+  account folder: f, tables: 97
+  users (18): 777000=telegram;;;; 140267078=gif search;;;gif; 238060166=алексей тюников;;;alex_t; 334862310=alex;;;t_alex; 1237190930=group help;;;ghclone5bot; 1381559935=gihgnlee;;;bbhhy199; 5436195189=ремонт apple,samsung,xiaomi,iphone,ipad, macbook,айфон,макбук;;;discountservicebot; 6301682067=bebe wang;;;; 7368665005=alex t;;;; 8329824015=alerta macbook;;;macbook_samay_bot; 8420786653=sam 10-6-15-7;;;sam_macbot; 8553355326=macbook main bot;;;samapp_mac_bot; 8605373837=syds local;;;sammii_codex_macbook_bot; 8693615061=hans_bot;;;samhans_macboob_bot; 8697379534=맥북클로드봇;;;sam_macbook_claude_bot; 8903230601=;;;; 9160220963=sam mackbooks;;;; 9243692462=david tran;;;
+  chats (19): 1144638024=gerchik trading ecosystem; 1222113791=alexander turi; 1253765648=сервис и ремонт apple iphone/ipad/macbook/applewatch, samsung, meizu, xiaomi, huawei; 1381642532=alex tv; 1478895213=alex random art & travel; 1578050696=alexandra trusova; 1591184686=alexandros tsopozidis; 1719954244=khabib nurmagomedov; 2068326135=cartel store | apple | samsung | dyson | playstation | iphone | macbook | imac | ipad | watch | airpods; 2358653365=apple, samsung, dyson, xiaomi, jbl, iphone , macbook, ipad по приятным ценам; 2477631974=nói gì cũng được 🍓; 2617201812=snoop dogg; 3215169656=купить iphone/ samsung/macbook/dyson/sony; 3817460323=𝐀𝐋𝐄𝐗 𝐆𝐎𝐍𝐙𝐀𝐋𝐄𝐙 𝐓𝐑𝐀𝐃𝐄𝐑(𝐅𝐗𝐀𝐋𝐄𝐗𝐆)✹; 3825288515=g; 3864078235=$𝟏𝟎𝟎 𝐓𝐎 $𝟏𝐌 𝐓𝐑𝐀𝐃𝐄𝐒 (𝐀𝐋𝐄𝐗𝐆) ✹; 3940482413=rosì’s house; 5253641241=burnaby tech deals; 5272785783=rosì’s house
+  messages_v2: 21 rows -> telegram_nonroot_tg_f_messages.csv
+  raw bytes: 'MacBook' x23 in cache4.db
+  raw bytes: 'Serials are off' x1 in cache4.db
+  raw bytes: '850' x14 in cache4.db
+  raw bytes: 'Burnaby Tech Deals' x3 in cache4.db
+  raw bytes: 'stadium' x6 in cache4.db
+  raw bytes: 'Pleasure' x36 in cache4.db
+  raw bytes: 'MacBook' x250 in cache4.db-wal
+  raw bytes: 'Serials are off' x24 in cache4.db-wal
+  raw bytes: '850' x82 in cache4.db-wal
+  raw bytes: 'Burnaby Tech Deals' x35 in cache4.db-wal
+  raw bytes: 'Leaving now' x9 in cache4.db-wal
+  raw bytes: 'stadium' x2 in cache4.db-wal
+  raw bytes: 'bring cash' x17 in cache4.db-wal

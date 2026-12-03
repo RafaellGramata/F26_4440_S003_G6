@@ -1,0 +1,28 @@
+Source: nonroot\firefox_downgrade.tar  label: nonroot_ff  run: 2026-12-01 06:27:21 UTC
+
+[Firefox] analysis_nonroot\extracted\apps\org.mozilla.firefox\f\places.sqlite
+  history visits: 28 -> firefox_nonroot_ff_history.csv
+  bookmarks: 1
+    2026-12-01 05:30:10 UTC | CL-IN-2.3 Central Park Map NORTH 04OCT2024 - Central-Park-Map.pdf | https://www.burnaby.ca/sites/default/files/acquiadam/2025-01/Central-Park-Map.pdf
+  moz_places_tombstones: 0 rows
+  moz_historyvisit_tombstones: 0 rows
+  moz_bookmarks_deleted: 0 rows
+  moz_places_metadata_search_queries: 4 rows
+    (1, 'used macbook pro 14 2023 price vancouver')
+    (3, 'deer lake park burnaby parking')
+    (4, 'central park map')
+    (5, 'patterson skytrain station')
+  raw bytes: 'serial' x8 in places.sqlite
+  raw bytes: 'bonsor' x4 in places.sqlite
+  raw bytes: 'deer' x6 in places.sqlite
+  raw bytes: 'central' x15 in places.sqlite
+  raw bytes: 'patterson' x9 in places.sqlite
+  raw bytes: 'macbook' x19 in places.sqlite
+  raw bytes: 'quiet' x3 in places.sqlite
+  raw bytes: 'serial' x24 in places.sqlite-wal
+  raw bytes: 'bonsor' x8 in places.sqlite-wal
+  raw bytes: 'deer' x14 in places.sqlite-wal
+  raw bytes: 'central' x35 in places.sqlite-wal
+  raw bytes: 'patterson' x23 in places.sqlite-wal
+  raw bytes: 'macbook' x53 in places.sqlite-wal
+  raw bytes: 'quiet' x9 in places.sqlite-wal

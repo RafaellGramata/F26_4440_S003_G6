@@ -1,0 +1,692 @@
+Windows PowerShell 5.1
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+PS C:\Avilla-Forensics-Free> C:\Avilla-Forensics-Free\adb\adb.exe shell dumpsys package org.mozilla.firefox
+Activity Resolver Table:
+  Full MIME Types:
+      application/pdf:
+        b2e5935 org.mozilla.firefox/org.mozilla.fenix.IntentReceiverActivity filter bd4c7e9
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.BROWSABLE"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          StaticType: "application/pdf"
+      text/html:
+        b2e5935 org.mozilla.firefox/org.mozilla.fenix.IntentReceiverActivity filter 221c096
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.BROWSABLE"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "http"
+          Scheme: "https"
+          StaticType: "text/html"
+          StaticType: "text/plain"
+          StaticType: "application/xhtml+xml"
+      audio/*:
+        420c17a org.mozilla.firefox/androidx.media3.session.BluetoothValidationActivity filter b41bd2b
+          Action: "android.intent.action.VIEW"
+          Scheme: "content"
+          Authority: "media": -1
+          Path: "PatternMatcher{PREFIX: /internal/audio/media/}"
+          StaticType: "audio"
+          mPriority=0, mOrder=0, mHasStaticPartialTypes=true, mHasDynamicPartialTypes=false
+      application/xhtml+xml:
+        b2e5935 org.mozilla.firefox/org.mozilla.fenix.IntentReceiverActivity filter 221c096
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.BROWSABLE"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "http"
+          Scheme: "https"
+          StaticType: "text/html"
+          StaticType: "text/plain"
+          StaticType: "application/xhtml+xml"
+      text/plain:
+        b2e5935 org.mozilla.firefox/org.mozilla.fenix.IntentReceiverActivity filter 221c096
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.BROWSABLE"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "http"
+          Scheme: "https"
+          StaticType: "text/html"
+          StaticType: "text/plain"
+          StaticType: "application/xhtml+xml"
+        b2e5935 org.mozilla.firefox/org.mozilla.fenix.IntentReceiverActivity filter b10e417
+          Action: "android.intent.action.SEND"
+          Category: "android.intent.category.DEFAULT"
+          StaticType: "text/plain"
+
+  Base MIME Types:
+      text:
+        b2e5935 org.mozilla.firefox/org.mozilla.fenix.IntentReceiverActivity filter 221c096
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.BROWSABLE"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "http"
+          Scheme: "https"
+          StaticType: "text/html"
+          StaticType: "text/plain"
+          StaticType: "application/xhtml+xml"
+        b2e5935 org.mozilla.firefox/org.mozilla.fenix.IntentReceiverActivity filter 221c096
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.BROWSABLE"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "http"
+          Scheme: "https"
+          StaticType: "text/html"
+          StaticType: "text/plain"
+          StaticType: "application/xhtml+xml"
+        b2e5935 org.mozilla.firefox/org.mozilla.fenix.IntentReceiverActivity filter b10e417
+          Action: "android.intent.action.SEND"
+          Category: "android.intent.category.DEFAULT"
+          StaticType: "text/plain"
+      application:
+        b2e5935 org.mozilla.firefox/org.mozilla.fenix.IntentReceiverActivity filter 221c096
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.BROWSABLE"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "http"
+          Scheme: "https"
+          StaticType: "text/html"
+          StaticType: "text/plain"
+          StaticType: "application/xhtml+xml"
+        b2e5935 org.mozilla.firefox/org.mozilla.fenix.IntentReceiverActivity filter bd4c7e9
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.BROWSABLE"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          StaticType: "application/pdf"
+
+  Wild MIME Types:
+      audio:
+        420c17a org.mozilla.firefox/androidx.media3.session.BluetoothValidationActivity filter b41bd2b
+          Action: "android.intent.action.VIEW"
+          Scheme: "content"
+          Authority: "media": -1
+          Path: "PatternMatcher{PREFIX: /internal/audio/media/}"
+          StaticType: "audio"
+          mPriority=0, mOrder=0, mHasStaticPartialTypes=true, mHasDynamicPartialTypes=false
+
+  Schemes:
+      http:
+        b2e5935 org.mozilla.firefox/org.mozilla.fenix.IntentReceiverActivity filter 72d2658
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Category: "mozilla.components.pwa.category.SHORTCUT"
+          Scheme: "http"
+          Scheme: "https"
+        b2e5935 org.mozilla.firefox/org.mozilla.fenix.IntentReceiverActivity filter 221c096
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.BROWSABLE"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "http"
+          Scheme: "https"
+          StaticType: "text/html"
+          StaticType: "text/plain"
+          StaticType: "application/xhtml+xml"
+        b2e5935 org.mozilla.firefox/org.mozilla.fenix.IntentReceiverActivity filter 4e6870
+          Action: "android.nfc.action.NDEF_DISCOVERED"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "http"
+          Scheme: "https"
+      fenix:
+        7dd2b4f org.mozilla.firefox/org.mozilla.fenix.HomeActivity filter a77b2dc
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.BROWSABLE"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "fenix"
+          Authority: "enable_private_browsing": -1
+          Authority: "home": -1
+          Authority: "home_collections": -1
+          Authority: "install_search_widget": -1
+          Authority: "make_default_browser": -1
+          Authority: "open": -1
+          Authority: "privacy_report": -1
+          Authority: "settings": -1
+          Authority: "settings_accessibility": -1
+          Authority: "settings_addon_manager": -1
+          Authority: "settings_ai_controls": -1
+          Authority: "settings_delete_browsing_data": -1
+          Authority: "settings_ip_protection": -1
+          Authority: "settings_logins": -1
+          Authority: "settings_notifications": -1
+          Authority: "settings_marketing_notifications": -1
+          Authority: "settings_privacy": -1
+          Authority: "settings_search_engine": -1
+          Authority: "settings_tracking_protection": -1
+          Authority: "settings_app_icon": -1
+          Authority: "share_sheet": -1
+          Authority: "turn_on_sync": -1
+          Authority: "urls_bookmarks": -1
+          Authority: "urls_history": -1
+          Authority: "settings_private_browsing": -1
+          Authority: "protections_dashboard": -1
+        b2e5935 org.mozilla.firefox/org.mozilla.fenix.IntentReceiverActivity filter ff853b1
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.BROWSABLE"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "fenix"
+          Authority: "settings_wallpapers": -1
+      https:
+        b2e5935 org.mozilla.firefox/org.mozilla.fenix.IntentReceiverActivity filter 9128f3b
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme: "https"
+          Authority: "accounts.firefox.com": -1
+          Path: "PatternMatcher{PREFIX: /pair}"
+          AutoVerify=true
+        b2e5935 org.mozilla.firefox/org.mozilla.fenix.IntentReceiverActivity filter 72d2658
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Category: "mozilla.components.pwa.category.SHORTCUT"
+          Scheme: "http"
+          Scheme: "https"
+        b2e5935 org.mozilla.firefox/org.mozilla.fenix.IntentReceiverActivity filter 221c096
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.BROWSABLE"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "http"
+          Scheme: "https"
+          StaticType: "text/html"
+          StaticType: "text/plain"
+          StaticType: "application/xhtml+xml"
+        b2e5935 org.mozilla.firefox/org.mozilla.fenix.IntentReceiverActivity filter b15022
+          Action: "mozilla.components.feature.pwa.VIEW_PWA"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "https"
+        b2e5935 org.mozilla.firefox/org.mozilla.fenix.IntentReceiverActivity filter 4e6870
+          Action: "android.nfc.action.NDEF_DISCOVERED"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "http"
+          Scheme: "https"
+      content:
+        b2e5935 org.mozilla.firefox/org.mozilla.fenix.IntentReceiverActivity filter bd4c7e9
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.BROWSABLE"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          StaticType: "application/pdf"
+        420c17a org.mozilla.firefox/androidx.media3.session.BluetoothValidationActivity filter b41bd2b
+          Action: "android.intent.action.VIEW"
+          Scheme: "content"
+          Authority: "media": -1
+          Path: "PatternMatcher{PREFIX: /internal/audio/media/}"
+          StaticType: "audio"
+          mPriority=0, mOrder=0, mHasStaticPartialTypes=true, mHasDynamicPartialTypes=false
+
+  Non-Data Actions:
+      mozilla.components.feature.pwa.PWA_LAUNCHER:
+        4099b9c org.mozilla.firefox/mozilla.components.feature.pwa.WebAppLauncherActivity filter c28f9a5
+          Action: "mozilla.components.feature.pwa.PWA_LAUNCHER"
+      android.intent.action.MAIN:
+        f9e5fe5 org.mozilla.firefox/.AppCool filter 7c4caba
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+        a6b2d6b org.mozilla.firefox/.AppMomo filter 33b20c8
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+        6da1561 org.mozilla.firefox/.AppMinimal filter 764d886
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+        d8d3547 org.mozilla.firefox/.AppFlaming filter 7458174
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+        9c1a69d org.mozilla.firefox/.AppPride filter 2a5f712
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+        bdddee3 org.mozilla.firefox/.AppCuddling filter df340e0
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+        b970f99 org.mozilla.firefox/.AppPixelated filter f68725e
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+        505863f org.mozilla.firefox/.AppRetro2004 filter 5fb8b0c
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+        7c00c55 org.mozilla.firefox/.AppGradientNorthernLights filter f45566a
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+        d6475b org.mozilla.firefox/.AppGradientMidnight filter 5c4bf8
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+        4218d1 org.mozilla.firefox/.AppGradientTwilight filter 25a6f36
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+        827fe37 org.mozilla.firefox/.AppGradientBlueHour filter e062fa4
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+        7fe710d org.mozilla.firefox/.AppGradientSunset filter ad648c2
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+        f7446d3 org.mozilla.firefox/.AppGradientGoldenHour filter c48a210
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+        4ae1109 org.mozilla.firefox/.AppGradientSunrise filter d442f0e
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+        f327d2f org.mozilla.firefox/.AppSolidPurpleDark filter bfdcf3c
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+        49db4c5 org.mozilla.firefox/.AppSolidPurple filter 9982e1a
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+        5f3bd4b org.mozilla.firefox/.AppSolidBlue filter f76a328
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+        429d841 org.mozilla.firefox/.AppSolidGreen filter 8fb11e6
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+        3ee327 org.mozilla.firefox/.AppSolidRed filter b26c9d4
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+        efab77d org.mozilla.firefox/.AppSolidDark filter c566672
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+        22c8ac3 org.mozilla.firefox/.AppSolidLight filter 510af40
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+        9004e79 org.mozilla.firefox/.AlternativeApp filter 7a077be
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+        ec3101f org.mozilla.firefox/.App filter ef17f6c
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+        b2e5935 org.mozilla.firefox/org.mozilla.fenix.IntentReceiverActivity filter 5e851ca
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.APP_BROWSER"
+          Category: "android.intent.category.DEFAULT"
+      org.mozilla.gecko.WEBAPP:
+        5b84c6e org.mozilla.firefox/org.mozilla.gecko.LauncherActivity filter 1d63f0f
+          Action: "org.mozilla.gecko.WEBAPP"
+      android.intent.action.ASSIST:
+        b2e5935 org.mozilla.firefox/org.mozilla.fenix.IntentReceiverActivity filter e35aab3
+          Action: "android.intent.action.ASSIST"
+          Category: "android.intent.category.DEFAULT"
+      android.intent.action.WEB_SEARCH:
+        b2e5935 org.mozilla.firefox/org.mozilla.fenix.IntentReceiverActivity filter b8d79ed
+          Action: "android.intent.action.WEB_SEARCH"
+          Category: "android.intent.category.DEFAULT"
+      android.intent.action.SEARCH:
+        b2e5935 org.mozilla.firefox/org.mozilla.fenix.IntentReceiverActivity filter c7a5004
+          Action: "android.intent.action.SEARCH"
+          Category: "android.intent.category.DEFAULT"
+
+  MIME Typed Actions:
+      android.intent.action.SEND:
+        b2e5935 org.mozilla.firefox/org.mozilla.fenix.IntentReceiverActivity filter b10e417
+          Action: "android.intent.action.SEND"
+          Category: "android.intent.category.DEFAULT"
+          StaticType: "text/plain"
+      android.intent.action.VIEW:
+        b2e5935 org.mozilla.firefox/org.mozilla.fenix.IntentReceiverActivity filter 221c096
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.BROWSABLE"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "http"
+          Scheme: "https"
+          StaticType: "text/html"
+          StaticType: "text/plain"
+          StaticType: "application/xhtml+xml"
+        b2e5935 org.mozilla.firefox/org.mozilla.fenix.IntentReceiverActivity filter bd4c7e9
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.BROWSABLE"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "content"
+          StaticType: "application/pdf"
+        420c17a org.mozilla.firefox/androidx.media3.session.BluetoothValidationActivity filter b41bd2b
+          Action: "android.intent.action.VIEW"
+          Scheme: "content"
+          Authority: "media": -1
+          Path: "PatternMatcher{PREFIX: /internal/audio/media/}"
+          StaticType: "audio"
+          mPriority=0, mOrder=0, mHasStaticPartialTypes=true, mHasDynamicPartialTypes=false
+
+Receiver Resolver Table:
+  Non-Data Actions:
+      androidx.profileinstaller.action.SAVE_PROFILE:
+        1c699ce org.mozilla.firefox/androidx.profileinstaller.ProfileInstallReceiver filter af82e85
+          Action: "androidx.profileinstaller.action.SAVE_PROFILE"
+      androidx.profileinstaller.action.INSTALL_PROFILE:
+        1c699ce org.mozilla.firefox/androidx.profileinstaller.ProfileInstallReceiver filter 7c070ef
+          Action: "androidx.profileinstaller.action.INSTALL_PROFILE"
+      com.google.android.c2dm.intent.RECEIVE:
+        72d41f6 org.mozilla.firefox/com.google.firebase.iid.FirebaseInstanceIdReceiver filter 2a239f7
+          Action: "com.google.android.c2dm.intent.RECEIVE"
+      androidx.profileinstaller.action.SKIP_FILE:
+        1c699ce org.mozilla.firefox/androidx.profileinstaller.ProfileInstallReceiver filter 73317fc
+          Action: "androidx.profileinstaller.action.SKIP_FILE"
+      org.mozilla.fenix.ACTION_PRINT:
+        33923cc org.mozilla.firefox/org.mozilla.fenix.components.share.PrintReceiver filter 4049615
+          Action: "org.mozilla.fenix.ACTION_PRINT"
+      androidx.profileinstaller.action.BENCHMARK_OPERATION:
+        1c699ce org.mozilla.firefox/androidx.profileinstaller.ProfileInstallReceiver filter 9b684da
+          Action: "androidx.profileinstaller.action.BENCHMARK_OPERATION"
+      android.intent.action.BOOT_COMPLETED:
+        3e38782 org.mozilla.firefox/androidx.work.impl.background.systemalarm.RescheduleReceiver filter bb67e93
+          Action: "android.intent.action.BOOT_COMPLETED"
+      com.attribution.SYSTEM_INSTALLER_REFERRER:
+        cc4cda0 org.mozilla.firefox/com.adjust.sdk.AdjustPreinstallReferrerReceiver filter 327d59
+          Action: "com.attribution.SYSTEM_INSTALLER_REFERRER"
+      org.mozilla.fenix.TRIGGER_MESSAGE_WORKER:
+        4ec7d2a org.mozilla.firefox/org.mozilla.fenix.messaging.QAMessageNotificationWorkerReceiver filter f50471b
+          Action: "org.mozilla.fenix.TRIGGER_MESSAGE_WORKER"
+      org.mozilla.fenix.ACTION_SAVE_TO_PDF:
+        386ad1e org.mozilla.firefox/org.mozilla.fenix.components.share.SaveToPdfReceiver filter c4b09ff
+          Action: "org.mozilla.fenix.ACTION_SAVE_TO_PDF"
+      android.appwidget.action.APPWIDGET_UPDATE:
+        ce2d588 org.mozilla.firefox/org.mozilla.gecko.search.SearchWidgetProvider filter 8d48b21
+          Action: "android.appwidget.action.APPWIDGET_UPDATE"
+        1697b46 org.mozilla.firefox/org.mozilla.fenix.widget.glance.SearchBarWidgetReceiver filter b9d0107
+          Action: "android.appwidget.action.APPWIDGET_UPDATE"
+        a93c234 org.mozilla.firefox/org.mozilla.fenix.widget.glance.SearchBarWithLensWidgetReceiver filter e4db85d
+          Action: "android.appwidget.action.APPWIDGET_UPDATE"
+        a3205d2 org.mozilla.firefox/org.mozilla.fenix.widget.glance.CompactSearchBarWidgetReceiver filter 77ea6a3
+          Action: "android.appwidget.action.APPWIDGET_UPDATE"
+      androidx.work.diagnostics.REQUEST_DIAGNOSTICS:
+        ff6ded0 org.mozilla.firefox/androidx.work.impl.diagnostics.DiagnosticsReceiver filter 8e06ec9
+          Action: "androidx.work.diagnostics.REQUEST_DIAGNOSTICS"
+      android.intent.action.MY_PACKAGE_REPLACED:
+        8c62064 org.mozilla.firefox/androidx.glance.appwidget.MyPackageReplacedReceiver filter b9272cd
+          Action: "android.intent.action.MY_PACKAGE_REPLACED"
+      org.mozilla.fenix.NIMBUS_TOOLING:
+        4bab0b8 org.mozilla.firefox/org.mozilla.fenix.experiments.QANimbusToolingReceiver filter ba57e91
+          Action: "org.mozilla.fenix.NIMBUS_TOOLING"
+
+Service Resolver Table:
+  Non-Data Actions:
+      android.service.autofill.AutofillService:
+        9cd2d0b org.mozilla.firefox/org.mozilla.fenix.autofill.AutofillService filter 197b7e8 permission android.permission.BIND_AUTOFILL_SERVICE
+          Action: "android.service.autofill.AutofillService"
+      androidx.media3.session.MediaSessionService:
+        b72a93d org.mozilla.firefox/mozilla.components.feature.listentopage.playback.ListenMediaSessionService filter 190d532
+          Action: "androidx.media3.session.MediaSessionService"
+      com.google.firebase.MESSAGING_EVENT:
+        e9f8ee7 org.mozilla.firefox/org.mozilla.fenix.push.FirebasePushService filter 5246a94
+          Action: "com.google.firebase.MESSAGING_EVENT"
+        24c3283 org.mozilla.firefox/com.google.firebase.messaging.FirebaseMessagingService filter 6279c00
+          Action: "com.google.firebase.MESSAGING_EVENT"
+          mPriority=-500, mOrder=0, mHasStaticPartialTypes=false, mHasDynamicPartialTypes=false
+      android.support.customtabs.action.CustomTabsService:
+        d122e01 org.mozilla.firefox/org.mozilla.fenix.customtabs.CustomTabsService filter 8814a6
+          Action: "android.support.customtabs.action.CustomTabsService"
+
+Permissions:
+  Permission [org.mozilla.firefox.permission.RECEIVE_DOWNLOAD_BROADCAST] (b35a751):
+    sourcePackage=org.mozilla.firefox
+    uid=10174 gids=null type=0 prot=signature
+    perm=Permission{64b9b3e org.mozilla.firefox.permission.RECEIVE_DOWNLOAD_BROADCAST}
+
+Permissions:
+  Permission [org.mozilla.firefox.permission.PROFILER_INTERNAL] (8791bb6):
+    sourcePackage=org.mozilla.firefox
+    uid=10174 gids=null type=0 prot=signature
+    perm=Permission{7722d9f org.mozilla.firefox.permission.PROFILER_INTERNAL}
+
+Permissions:
+  Permission [org.mozilla.firefox.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION] (6c670b7):
+    sourcePackage=org.mozilla.firefox
+    uid=10174 gids=null type=0 prot=signature
+    perm=Permission{d7e0eec org.mozilla.firefox.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION}
+
+Registered ContentProviders:
+  org.mozilla.firefox/com.google.firebase.provider.FirebaseInitProvider:
+    Provider{dc072b5 org.mozilla.firefox/com.google.firebase.provider.FirebaseInitProvider}
+  org.mozilla.firefox/androidx.startup.InitializationProvider:
+    Provider{ae22d4a org.mozilla.firefox/androidx.startup.InitializationProvider}
+  org.mozilla.firefox/org.mozilla.fenix.components.LensFileProvider:
+    Provider{d5604bb org.mozilla.firefox/org.mozilla.fenix.components.LensFileProvider}
+  org.mozilla.firefox/org.mozilla.gecko.GeckoClipboardContentProvider:
+    Provider{6b32dd8 org.mozilla.firefox/org.mozilla.gecko.GeckoClipboardContentProvider}
+  org.mozilla.firefox/org.mozilla.fenix.perf.ProfilerProvider:
+    Provider{f528531 org.mozilla.firefox/org.mozilla.fenix.perf.ProfilerProvider}
+  org.mozilla.firefox/mozilla.components.feature.prompts.provider.FileProvider:
+    Provider{f9dd416 org.mozilla.firefox/mozilla.components.feature.prompts.provider.FileProvider}
+  org.mozilla.firefox/androidx.core.content.FileProvider:
+    Provider{bd63197 org.mozilla.firefox/androidx.core.content.FileProvider}
+  org.mozilla.firefox/mozilla.components.support.utils.provider.FileProvider:
+    Provider{f194f84 org.mozilla.firefox/mozilla.components.support.utils.provider.FileProvider}
+  org.mozilla.firefox/com.adjust.sdk.SystemLifecycleContentProvider:
+    Provider{819436d org.mozilla.firefox/com.adjust.sdk.SystemLifecycleContentProvider}
+
+ContentProvider Authorities:
+  [org.mozilla.firefox.profiler]:
+    Provider{f528531 org.mozilla.firefox/org.mozilla.fenix.perf.ProfilerProvider}
+      applicationInfo=ApplicationInfo{34c5857 org.mozilla.firefox}
+  [org.mozilla.firefox.adjust-lifecycle-provider]:
+    Provider{819436d org.mozilla.firefox/com.adjust.sdk.SystemLifecycleContentProvider}
+      applicationInfo=ApplicationInfo{4b64f44 org.mozilla.firefox}
+  [org.mozilla.firefox.feature.downloads.fileprovider]:
+    Provider{f194f84 org.mozilla.firefox/mozilla.components.support.utils.provider.FileProvider}
+      applicationInfo=ApplicationInfo{5ea82d org.mozilla.firefox}
+  [org.mozilla.firefox.feature.prompts.fileprovider]:
+    Provider{f9dd416 org.mozilla.firefox/mozilla.components.feature.prompts.provider.FileProvider}
+      applicationInfo=ApplicationInfo{f598162 org.mozilla.firefox}
+  [org.mozilla.firefox.lens.fileprovider]:
+    Provider{d5604bb org.mozilla.firefox/org.mozilla.fenix.components.LensFileProvider}
+      applicationInfo=ApplicationInfo{25422f3 org.mozilla.firefox}
+  [org.mozilla.firefox.firebaseinitprovider]:
+    Provider{dc072b5 org.mozilla.firefox/com.google.firebase.provider.FirebaseInitProvider}
+      applicationInfo=ApplicationInfo{b6b1bb0 org.mozilla.firefox}
+  [org.mozilla.firefox.clipboard]:
+    Provider{6b32dd8 org.mozilla.firefox/org.mozilla.gecko.GeckoClipboardContentProvider}
+      applicationInfo=ApplicationInfo{92a9a29 org.mozilla.firefox}
+  [org.mozilla.firefox.fileprovider]:
+    Provider{bd63197 org.mozilla.firefox/androidx.core.content.FileProvider}
+      applicationInfo=ApplicationInfo{6d251ae org.mozilla.firefox}
+  [org.mozilla.firefox.androidx-startup]:
+    Provider{ae22d4a org.mozilla.firefox/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{703fb4f org.mozilla.firefox}
+
+Key Set Manager:
+  [org.mozilla.firefox]
+      Signing KeySets: 43
+
+Packages:
+  Package [org.mozilla.firefox] (cbf7141):
+    userId=10174
+    sharedUser=SharedUserSetting{8478140 org.mozilla.firefox.sharedID/10174}
+    pkg=Package{d92ab org.mozilla.firefox}
+    codePath=/data/app/~~fZQMvznVxnJBh2T-eUZnCQ==/org.mozilla.firefox-zpSa676mPbA5vCkSHa8Qxw==
+    resourcePath=/data/app/~~fZQMvznVxnJBh2T-eUZnCQ==/org.mozilla.firefox-zpSa676mPbA5vCkSHa8Qxw==
+    legacyNativeLibraryDir=/data/app/~~fZQMvznVxnJBh2T-eUZnCQ==/org.mozilla.firefox-zpSa676mPbA5vCkSHa8Qxw==/lib
+    primaryCpuAbi=x86_64
+    secondaryCpuAbi=null
+    versionCode=2016196679 minSdk=29 targetSdk=37
+    versionName=160.0.1
+    splits=[base, config.x86_64, config.xxhdpi]
+    apkSigningVersion=3
+    applicationInfo=ApplicationInfo{d92ab org.mozilla.firefox}
+    flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE HAS_DOMAIN_URLS PARTIALLY_DIRECT_BOOT_AWARE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    queriesPackages=[]
+    queriesIntents=[Intent { act=android.intent.action.SEND dat=content://*/* typ=text/plain }, Intent { act=android.intent.action.VIEW cat=[android.intent.category.DEFAULT] dat=content://*/* typ=*/* }]
+    dataDir=/data/user/0/org.mozilla.firefox
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesOptionalLibraries:
+      android.car
+      androidx.window.extensions
+      androidx.window.sidecar
+    usesLibraryFiles:
+      /system_ext/framework/androidx.window.sidecar.jar
+    timeStamp=2026-11-30 22:13:14
+    firstInstallTime=2026-11-29 17:17:43
+    lastUpdateTime=2026-11-30 22:13:15
+    signatures=PackageSignatures{77099be version:3, signatures:[83971b6f], past signatures:[]}
+    installPermissionsFixed=true
+    pkgFlags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    declared permissions:
+      org.mozilla.firefox.permission.PROFILER_INTERNAL: prot=signature, INSTALLED
+      org.mozilla.firefox.permission.RECEIVE_DOWNLOAD_BROADCAST: prot=signature, INSTALLED
+      org.mozilla.firefox.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: prot=signature, INSTALLED
+    requested permissions:
+      android.permission.INTERNET
+      android.permission.ACCESS_NETWORK_STATE
+      android.permission.READ_EXTERNAL_STORAGE: restricted=true
+      android.permission.ACCESS_COARSE_LOCATION
+      android.permission.ACCESS_FINE_LOCATION
+      android.permission.ACCESS_LOCAL_NETWORK
+      android.permission.CAMERA
+      android.permission.RECORD_AUDIO
+      android.permission.VIBRATE
+      android.permission.USE_BIOMETRIC
+      android.permission.REQUEST_INSTALL_PACKAGES
+      android.permission.QUERY_ALL_PACKAGES
+      android.permission.POST_NOTIFICATIONS
+      android.permission.READ_MEDIA_AUDIO
+      android.permission.CREDENTIAL_MANAGER_SET_ORIGIN
+      android.permission.CREDENTIAL_MANAGER_QUERY_CANDIDATE_CREDENTIALS
+      com.adjust.preinstall.READ_PERMISSION
+      org.mozilla.firefox.permission.PROFILER_INTERNAL
+      android.permission.REQUEST_DELETE_PACKAGES
+      android.permission.READ_MEDIA_VISUAL_USER_SELECTED
+      android.permission.FOREGROUND_SERVICE_DATA_SYNC
+      android.permission.FOREGROUND_SERVICE
+      android.permission.DOWNLOAD_WITHOUT_NOTIFICATION
+      org.mozilla.firefox.permission.RECEIVE_DOWNLOAD_BROADCAST
+      android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK
+      android.permission.WAKE_LOCK
+      android.permission.FOREGROUND_SERVICE_SPECIAL_USE
+      android.permission.USE_FINGERPRINT
+      com.google.android.gms.permission.AD_ID
+      com.google.android.c2dm.permission.RECEIVE
+      android.permission.MODIFY_AUDIO_SETTINGS
+      android.permission.RECEIVE_BOOT_COMPLETED
+      org.mozilla.firefox.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+      com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE
+    install permissions:
+      android.permission.DOWNLOAD_WITHOUT_NOTIFICATION: granted=true
+      com.google.android.c2dm.permission.RECEIVE: granted=true
+      android.permission.MODIFY_AUDIO_SETTINGS: granted=true
+      android.permission.FOREGROUND_SERVICE: granted=true
+      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      org.mozilla.firefox.permission.RECEIVE_DOWNLOAD_BROADCAST: granted=true
+      android.permission.INTERNET: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      android.permission.USE_FINGERPRINT: granted=true
+      android.permission.REQUEST_DELETE_PACKAGES: granted=true
+      org.mozilla.firefox.permission.PROFILER_INTERNAL: granted=true
+      org.mozilla.firefox.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.VIBRATE: granted=true
+      android.permission.USE_BIOMETRIC: granted=true
+      android.permission.QUERY_ALL_PACKAGES: granted=true
+      android.permission.WAKE_LOCK: granted=true
+    User 0: ceDataInode=139354 installed=true hidden=false suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+    overlay paths:
+      /product/overlay/EmulationPixel4/EmulationPixel4Overlay.apk
+      enabledComponents:
+        androidx.work.impl.background.systemalarm.RescheduleReceiver
+
+Queries:
+  system apps queryable: false
+  queries via package name:
+    com.google.android.gm:
+      org.mozilla.firefox
+  queries via intent:
+    com.google.android.documentsui:
+      org.mozilla.firefox
+    [com.google.android.gsf,com.google.android.gms]:
+      org.mozilla.firefox
+    com.google.android.googlequicksearchbox:
+      org.mozilla.firefox
+    com.google.android.gm:
+      org.mozilla.firefox
+    com.google.android.apps.youtube.music:
+      org.mozilla.firefox
+    com.google.android.apps.photos:
+      org.mozilla.firefox
+    com.google.android.apps.docs:
+      org.mozilla.firefox
+    com.google.android.calendar:
+      org.mozilla.firefox
+    com.google.android.youtube:
+      org.mozilla.firefox
+    net.cozic.joplin:
+      org.mozilla.firefox
+    org.mozilla.firefox:
+      com.google.android.tag
+      com.google.android.documentsui
+      com.android.htmlviewer
+      com.android.contacts
+      com.android.dialer
+      com.google.android.googlequicksearchbox
+      com.android.chrome
+      com.google.android.gm
+      com.google.android.apps.maps
+      com.google.android.apps.youtube.music
+      com.google.android.apps.photos
+      com.google.android.apps.docs
+      com.google.android.apps.messaging
+      com.google.android.calendar
+      de.dennisguse.opentracks.playstore
+      com.aurora.store
+      org.telegram.messenger
+      net.cozic.joplin
+  queryable via interaction:
+    User 0:
+      [com.android.location.fused,com.android.inputdevices,com.android.dynsystem,com.android.settings,com.android.server.telecom,com.android.providers.settings,com.android.emulator.multidisplay,com.android.keychain,android,com.android.wallpaperbackup,com.android.localtransport]:
+        org.mozilla.firefox
+
+Shared users:
+  SharedUser [org.mozilla.firefox.sharedID] (8478140):
+    userId=10174
+    Packages
+      PackageSetting{cbf7141 org.mozilla.firefox/10174}
+    install permissions:
+      android.permission.DOWNLOAD_WITHOUT_NOTIFICATION: granted=true
+      com.google.android.c2dm.permission.RECEIVE: granted=true
+      android.permission.MODIFY_AUDIO_SETTINGS: granted=true
+      android.permission.FOREGROUND_SERVICE: granted=true
+      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      org.mozilla.firefox.permission.RECEIVE_DOWNLOAD_BROADCAST: granted=true
+      android.permission.INTERNET: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      android.permission.USE_FINGERPRINT: granted=true
+      android.permission.REQUEST_DELETE_PACKAGES: granted=true
+      org.mozilla.firefox.permission.PROFILER_INTERNAL: granted=true
+      org.mozilla.firefox.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.VIBRATE: granted=true
+      android.permission.USE_BIOMETRIC: granted=true
+      android.permission.QUERY_ALL_PACKAGES: granted=true
+      android.permission.WAKE_LOCK: granted=true
+    User 0: 
+      gids=[3003]
+      runtime permissions:
+        android.permission.ACCESS_FINE_LOCATION: granted=true, flags=[ USER_SET|USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.READ_EXTERNAL_STORAGE: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED|RESTRICTION_INSTALLER_EXEMPT]
+        android.permission.ACCESS_COARSE_LOCATION: granted=true, flags=[ USER_SET|USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.CAMERA: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.RECORD_AUDIO: granted=true, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+
+Package Changes:
+  Sequence number=18
+  User 0:
+    seq=7, package=com.google.android.gms
+    seq=8, package=com.google.android.projection.gearhead
+    seq=13, package=org.mozilla.firefox
+    seq=17, package=org.telegram.messenger
+
+
+Dexopt state:
+  [org.mozilla.firefox]
+    path: /data/app/~~fZQMvznVxnJBh2T-eUZnCQ==/org.mozilla.firefox-zpSa676mPbA5vCkSHa8Qxw==/base.apk
+      x86_64: [status=speed-profile] [reason=install]
+
+
+Compiler stats:
+  [org.mozilla.firefox]
+     base.apk - 7041
+
+APEX session state:
+
+Active APEX packages:
+
+
+Inactive APEX packages:
+
+
+Factory APEX packages:
+
+
+PS C:\Avilla-Forensics-Free> 

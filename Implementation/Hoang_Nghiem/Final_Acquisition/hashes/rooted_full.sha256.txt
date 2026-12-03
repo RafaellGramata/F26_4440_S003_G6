@@ -1,0 +1,3 @@
+SHA256 hash of rooted_full.tar:
+008c589cb06f55018e6cce7f35bc8562ec8578b828e92625ac49d2568f093498
+CertUtil: -hashfile command completed successfully.

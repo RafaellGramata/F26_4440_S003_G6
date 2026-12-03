@@ -1,0 +1,24 @@
+SHA256 hash of firefox_160.0.1_base.apk:
+09d05d4932d74a664931af60286f7eae3141a96d5ffad3d7415aa951a5497a18
+CertUtil: -hashfile command completed successfully.
+SHA256 hash of firefox_160.0.1_split_config.x86_64.apk:
+0e6c793d918db781ef76b46b2dc62257d3c3f7aa90229f99d5e50da70d1456b8
+CertUtil: -hashfile command completed successfully.
+SHA256 hash of firefox_160.0.1_split_config.xxhdpi.apk:
+2a30d79163ba64cc9247c6ca5ba02b5141f466727fdec18145a75cfb52933bf1
+CertUtil: -hashfile command completed successfully.
+SHA256 hash of joplin_3.7.14_base.apk:
+ba17d2747e449c723fed6d9b8f556c2a3cdb91383041e97f80f1a9ecb1cc26de
+CertUtil: -hashfile command completed successfully.
+SHA256 hash of opentracks_4.22.0_base.apk:
+8337e8099710deadb4b2843815d97bc222cf4258eccc3f18363c61f6186db34c
+CertUtil: -hashfile command completed successfully.
+SHA256 hash of telegram_13.2.2_base.apk:
+47ebdaac21ca00b20f2872a9eebcce63f808c059f5de2fc4cd6fe3d060be1031
+CertUtil: -hashfile command completed successfully.
+SHA256 hash of telegram_13.2.2_split_config.x86_64.apk:
+407d40fef01719b83f8c1b9174816209259c2973406eed997de1fc0b4153d43d
+CertUtil: -hashfile command completed successfully.
+SHA256 hash of telegram_13.2.2_split_config.xxhdpi.apk:
+6324ac22764041608344a68f60a15994554cdadd081c0255f9916ee8d22dd0d4
+CertUtil: -hashfile command completed successfully.

@@ -1,0 +1,9 @@
+Privacy redactions applied before publishing to this repository (2026-12-03):
+- summary_*.txt: the Telegram users/chats lists were replaced with counts only,
+  because they contained unrelated real Telegram accounts, channels and bots.
+- telegram_nonroot_tg_f_messages.csv: 3 of 21 message records were removed
+  (one unrelated group message, one unsolicited message from an unknown user,
+  and one Telegram service login-code message). The 18 remaining records are
+  the scenario conversation with Sam (uid 9160220963) and the
+  "Burnaby Tech Deals" group (uid -5253641241).
+The unredacted files and their SHA-256 hashes are kept in the local evidence set.

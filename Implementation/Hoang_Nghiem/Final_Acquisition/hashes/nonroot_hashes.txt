@@ -1,0 +1,12 @@
+SHA256 hash of firefox_downgrade.ab:
+806bd9a616db8dc4b199f492260ecfa332cdf925146e3f67389035fa165ac83c
+CertUtil: -hashfile command completed successfully.
+SHA256 hash of telegram_downgrade.ab:
+91cbbae22b81aa1c6520917cdb65c7fe5c13d446fc6e551042902b0382024d9a
+CertUtil: -hashfile command completed successfully.
+SHA256 hash of firefox_downgrade.tar:
+77b57ece61f919d4dc68689433a3c3df9bac90fb731ce803f84a1196b800d06b
+CertUtil: -hashfile command completed successfully.
+SHA256 hash of telegram_downgrade.tar:
+b06e3560c9d0e9785c523d5719b0f298fa5311a6b09ab86327df0a6f34ea0d18
+CertUtil: -hashfile command completed successfully.
